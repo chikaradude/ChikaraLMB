@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "pl.panocha.chikaralmb.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ChikaraLMBMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
