@@ -14,14 +14,6 @@
   "license": "MIT",
   "icon": "assets/chikaralmb/icon.png",
   "environment": "*",
-  "entrypoints": {
-    "client": [
-      "pl.panocha.chikaralmb.client.ChikaraLMBClient"
-    ],
-    "main": [
-      "pl.panocha.chikaralmb.ChikaraLMB"
-    ]
-  },
   "mixins": [
     "chikaralmb.mixins.json"
   ],
