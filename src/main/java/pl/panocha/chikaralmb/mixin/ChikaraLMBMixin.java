@@ -40,7 +40,7 @@ public abstract class ChikaraLMBMixin {
             constant = @Constant(intValue = 5, ordinal = 1)
     )
     private int chikaralmb$modifyDestroyDelay(int original) {
-        return Math.max(0, original - chikaralmb$blocksBroken + 1);
+        return Math.max(0, original - Math.max(0, chikaralmb$blocksBroken - 2));
     }
 
     @Inject(
